@@ -22,7 +22,7 @@ dependencies:
     git:
       url: https://github.com/dart-lang/i18n
       path: pkgs/intl_translation
-      ref: c45e050426bdeaaa120e5ce856abb486863d0476
+      ref: 6e8ef24536569c92e7c6e360517665b2676ad5ff
   yaml: ^3.0.0
   path: ^1.0.0
   petitparser: '>=6.0.0 <8.0.0'  # flutter_localizations still requires 6.0.2
